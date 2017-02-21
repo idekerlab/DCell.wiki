@@ -11,8 +11,8 @@ DeepCell Web application provides simple user interface to the DeepCell neural n
 ### Overview
 There are two main features in this application:
 
-* Ontology DAG Browser
-* Gene deletion simulator
+* Ontology DAG (tree) browser
+* Gene deletion translator
 
 ### Ontology DAG Browser
 
@@ -24,22 +24,38 @@ The main view is designed for browsing GO/CLIXO ontology as a tree.  The tree vi
 To show the details about the term, just click it to open the property panel.
 
 #### Term Search
+
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/go-details.png)
 
-
-If you are interested in specific terms or biological functions, you can use the term locator to find the terms of your interest.
-
+If you are interested in specific terms or biological functions, you can use the term locator to find the terms of your interest. Just type in the keywords/term name to find them.
 
 
 ### Gene Deletion Translator
+1. Search genes - you can use keywords or exact gene ID for searching genes you want to use for the translation.
+1. Select genes - To select genes you want to send to the DeepCell server, just click the check box on the left of the gene name.
+1. Click RUN - This  
 
-1. Search genes - you can use keywords and exact gene ID for 
+#### Limitations
+For this version, you can choose up to two genes for the simulation.  
 
-* Deep Neural Network View
-* Property Panel
-* Search Panel
-  * Term Search
-  * Gene Search
+#### Result Viewer
+After few seconds, the app displays the result of the translation as an interactive network view.
+
+##### Basic Network (DAG) View
+Size of the term represents importance of the term in the result.
+
+![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/result-view.png)
+
+Once you click the term, the internal neurons used in the ANN will be displayed.
+
+![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/neuron-expanded.png)
+
+##### Neural Network View
+
+If you choose _Show Neurons_ option, it expands the nodes to show the internal neurons.
+
+![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/neural-network-view.png)
+
 
 ## Developer's Guide
 (TBD)
