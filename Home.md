@@ -33,7 +33,7 @@ If you are interested in specific terms or biological functions, you can use the
 ### Gene Deletion Translator
 1. Search genes - you can use keywords or exact gene ID for searching genes you want to use for the translation.
 1. Select genes - To select genes you want to send to the DeepCell server, just click the check box on the left of the gene name.
-1. Click RUN - This  
+1. Click RUN - This send the pair of genes to the DeepCell server and run the simulation.  Usually, it takes few seconds to finish. 
 
 #### Limitations
 For this version, you can choose up to two genes for the simulation.  
