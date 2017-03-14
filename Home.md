@@ -4,7 +4,7 @@
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/overview.png)
 
-***DeepCell Web*** provides simple user interface to browse ontology DAG and access to the DeepCell neural network service for translating gene deletion.
+***[DeepCell Web](http://deep-cell.ucsd.edu/)*** provides simple user interface to browse ontology DAG used as an neural network and access to the DeepCell service for translating gene deletion.
 
 ## User Documents
 
