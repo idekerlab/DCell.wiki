@@ -4,9 +4,10 @@
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/overview.png)
 
-DeepCell Web application provides simple user interface to the DeepCell neural network service.
+DeepCell Web provides simple user interface to the DeepCell neural network service.
 
-## Quick Start Guide
+
+* [Quick Start Guide]()
 
 ### Overview
 There are two main features in this application:
