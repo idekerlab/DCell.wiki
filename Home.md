@@ -4,7 +4,7 @@
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/overview.png)
 
-***[DeepCell Web](http://deep-cell.ucsd.edu/)*** provides simple user interface to browse ontology DAG used as an neural network and access to the DeepCell service for translating gene deletion.
+***[DeepCell Web](http://deep-cell.ucsd.edu/)*** provides simple user interface to browse the ontology DAG used as a neural network and access to the DeepCell service for translating gene deletion.
 
 ## User Documents
 
@@ -14,7 +14,7 @@
 ## Developer Guide
 (TBD)
 
-## Deploy your own DeepCell Server
+## Deploy your own DeepCell neural network server
 (TBD)
 
 ----
