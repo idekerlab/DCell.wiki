@@ -4,10 +4,9 @@
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/overview.png)
 
-DeepCell Web provides simple user interface to the DeepCell neural network service.
+***DeepCell Web*** provides simple user interface to browse ontology DAG and access to the DeepCell neural network service for translating gene deletion.
 
-
-* [Quick Start Guide]()
+* [Quick Start Guide](Quick-Start-Guide) - Please read this first!
 
 ### Overview
 There are two main features in this application:
