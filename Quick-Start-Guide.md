@@ -1,10 +1,9 @@
-# Quick start guide for the first time users
-
 ## Overview
+
 DeepCell Web app has two main features, which are:
 
-* Ontology DAG (tree) browser
-* Gene deletion translator
+* Ontology DAG (tree) browser - for visualizing structure of the neural networks
+* Gene deletion translator - for calling DeepCell neural network service to simulate gene deletion
 
 These two features are independent to each other and you can use any of these during your session with the DeepCell Web application.
 
