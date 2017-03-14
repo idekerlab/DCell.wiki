@@ -8,7 +8,7 @@
 
 ## User Documents
 
-* [Quick Start Guide](Quick-Start-Guide) - Please read this first!
+* [Quick Start Guide](Quick-Start-Guide) - **Please read this first!**
 * Publication (TBD)
 
 ## Developer Guide
