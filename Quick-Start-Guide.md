@@ -10,14 +10,16 @@ These two features are independent to each other and you can use any of these du
 
 ### 1. Use DeepCell Web as an Ontology Tree (DAG) Browser
 
-The main view is designed for browsing GO/CLIXO ontology as a tree.  The tree visualization is interactive, and you can use the following actions to zoom/pan the view:
+The main view of this application is designed for browsing GO/CLIXO ontology.  This visualized ontology tree is the neural network used for the translator and users can see the actual structure of the ANN visually with this feature.
+
+This visualization part is interactive, and you can use the following actions to zoom/pan the view:
 
 * Zoom-in/out - Mouse wheel
 * Pan - Left-click and drag
 
 To show the details about the term, just click it to open the property panel.
 
-#### Term Search
+#### Locate a term in the tree
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/go-details.png)
 
