@@ -11,7 +11,7 @@
 * [Quick Start Guide](Quick-Start-Guide) - Please read this first!
 * Publication (TBD)
 
-## Developer's Document
+## Developer Guide
 (TBD)
 
 ## Deploy your own DeepCell Server
