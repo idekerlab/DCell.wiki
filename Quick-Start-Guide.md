@@ -1,4 +1,4 @@
-# Quick Start
+# Quick start guide for the first time users
 
 ## Overview
 DeepCell Web app has two main features, which are:
@@ -6,9 +6,10 @@ DeepCell Web app has two main features, which are:
 * Ontology DAG (tree) browser
 * Gene deletion translator
 
-These two features are independent to each other and you can use any of these 
+These two features are independent to each other and you can use any of these during your session with the DeepCell Web application.
 
-### 1. Use as an Ontology Browser
+
+### 1. Use DeepCell Web as an Ontology Tree (DAG) Browser
 
 The main view is designed for browsing GO/CLIXO ontology as a tree.  The tree visualization is interactive, and you can use the following actions to zoom/pan the view:
 
