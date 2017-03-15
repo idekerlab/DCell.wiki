@@ -47,14 +47,17 @@ If you are interested in specific terms or biological functions, you can use the
 1. Type keywords for the terms you are interested in.  (e.g., *proteasome*)
 1. Click search button (magnifier icon)
 
-![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/go-details.png)
+![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/locate1.png)
 
-Now you can see the terms found by the query.  Click the term name to zoom in.  If you click the term in the main view, it shows the details for the terms in a separate panel.
-
-
+Now you can see the terms found by the query.  Click the term name to zoom in.  If you click the term in the main view, it shows the details for the terms in a separate panel.  Click a gene name to expand the details for the gene.
 
 
-### 2. Use as Gene Deletion Translator
+## 2. Use as Gene Deletion Translator
+
+In addition to browsing ontologies used as neural networks in the DeepCell translator service, you can actually run the translator from a simple user interface. 
+
+### How to run the simulation
+
 1. Search genes - you can use keywords or exact gene ID for searching genes you want to use for the translation.
 1. Select genes - To select genes you want to send to the DeepCell server, just click the check box on the left of the gene name.
 1. Click RUN - This send the pair of genes to the DeepCell server and run the simulation.  Usually, it takes few seconds to finish. 
