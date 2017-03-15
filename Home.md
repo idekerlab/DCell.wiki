@@ -25,7 +25,10 @@ DeepCell Web is an open source software distributed under [MIT License](https://
 
 ### Questions?
 
-Please send your kono ucsd edu
+Please send your questions to kono ucsd edu.
+
 
 &copy; 2017 UC, San Diego
 [Trey Ideker Lab](https://healthsciences.ucsd.edu/som/medicine/research/labs/ideker/Pages/default.aspx)
+
+Developed and maintained by [Keiichiro Ono](http://keiono.github.io/).
