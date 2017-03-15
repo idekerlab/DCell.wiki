@@ -2,7 +2,7 @@
 
 ***[DeepCell Web](http://deep-cell.ucsd.edu/)*** has two main features, which are:
 
-1. **Ontology DAG (tree) browser** - for visualizing structure of the neural networks
+1. **Ontology browser** - for visualizing structure of the neural networks
 1. **Gene deletion translator** - for calling DeepCell neural network service to simulate gene deletion
 
 These two features are independent to each other and you can use any of these during your session with the DeepCell Web.
@@ -39,11 +39,19 @@ In this version, DeepCell Web contains the following ontologies:
 
 By default, *Gene Ontology* is displayed in the main view.  You can switch the view by selecting one of these from the Neural Network Selector menu on the upper right hand side.  Note that it takes 10-20 seconds to switch the neural network since it downloads and render new data from the server. 
 
-#### **Locate Terms**
+### **Locate Terms**
+
+If you are interested in specific terms or biological functions, you can use the Term Locator to find those terms.  Locating terms is straightforward:
+
+1. Click ***LOCATE TERMS*** tab in the search window on the upper left
+1. Type keywords for the terms you are interested in.  (e.g., *proteasome*)
+1. Click search button (magnifier icon)
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/go-details.png)
 
-If you are interested in specific terms or biological functions, you can use the term locator to find the terms of your interest. Just type in the keywords/term name to find them.
+Now you can see the terms found by the query.  Click the term name to zoom in.  If you click the term in the main view, it shows the details for the terms in a separate panel.
+
+
 
 
 ### 2. Use as Gene Deletion Translator
