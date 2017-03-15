@@ -20,15 +20,26 @@ DeepCell Web is a single page web application and you can access all of its feat
 
 The main view of this application is designed for browsing GO/CLIXO ontology.  This visualized ontology tree is the neural network used for the translator and users can see the actual structure of the ANN visually with this feature.
 
-#### Browsing
-This visualization part is interactive, and you can use the following actions to zoom/pan the view:
+#### **Browsing**
 
-* Zoom-in/out - Mouse wheel
-* Pan - Left-click and drag
+The main visualization section is interactive. You can use the following actions to zoom/pan the view, just like map applications (e.g., Google Map).
+
+* **Zoom** - Mouse wheel
+* **Pan** - Left-click and drag
+* **Fit the entire tree** - Click the **Fit Content** button on the left
 
 To show the details about the term, just click it to open the property panel.
 
-#### Locate Terms
+##### Select an ontology
+
+In this version, DeepCell Web contains the following ontologies:
+
+* [Gene Ontology](http://www.geneontology.org/)
+* [CLIXO](https://academic.oup.com/bioinformatics/article/30/12/i34/389066/Inferring-gene-ontologies-from-pairwise-similarity) 
+
+By default, Gene Ontology is displayed in the main view.  You can switch the view by selecting one of these from the Neural Network Selector menu on the upper right hand side.  Note that it takes 10-20 seconds to switch the neural network since it downloads and render new data from the server. 
+
+#### **Locate Terms**
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/go-details.png)
 
