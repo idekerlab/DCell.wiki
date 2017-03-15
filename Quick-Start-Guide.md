@@ -54,22 +54,24 @@ Now you can see the terms found by the query.  Click the term name to zoom in.  
 
 ## 2. Use as Gene Deletion Translator
 
-In addition to browsing ontologies used as neural networks in the DeepCell translator service, you can actually run the translator from a simple user interface. 
+In addition to ontology browser for visualizing ontology trees used as neural networks in the DeepCell translator service, you can actually run the translator from this web application. 
 
 ### How to run the simulation
 
-1. Search genes - you can use keywords or exact gene ID for searching genes you want to use for the translation.
-1. Select genes - To select genes you want to send to the DeepCell server, just click the check box on the left of the gene name.
-1. Click RUN - This send the pair of genes to the DeepCell server and run the simulation.  Usually, it takes few seconds to finish. 
+1. Click ***SEARCH GENES*** tab
+1. Type keywords or exact gene ID for searching genes you want to use for the translation.
+1. Select *TWO genes* from the list.  Note that you need to select exactly two genes.
+1. Click the ***RUN*** button.  This send the pair of genes to the DeepCell server and run the simulation.  Usually, it takes few seconds to finish.
+1. Browse the result.  This is just like the main ontology viewer.  Use your mouse/trackpad to zoom/pan the result view.
 
 #### Limitations
 For this version, you can choose up to two genes for the simulation.  
 
-#### Result Viewer
-After few seconds, the app displays the result of the translation as an interactive network view.
+### Result Viewer
+When the simulation finishes, the app displays simulation result as an interactive network view.  It has two modes: basic and neural network views.
 
-##### Basic Network (DAG) View
-Size of the term represents importance of the term in the result.
+#### Basic Network View
+This view shows routes from the pair of genes to the root of the ontology tree.  Size of the term represents importance of the term in the result.
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/result-view.png)
 
@@ -79,7 +81,7 @@ Once you click the term, the internal neurons used in the ANN will be displayed.
 
 ##### Neural Network View
 
-If you choose _Show Neurons_ option, it expands the nodes to show the internal neurons.
+In the DeepCell service, the ontology DAG is used as a neural network.  This view represents the hidden neurons in the terms.  If you choose _Show Neurons_ option, it expands all nodes to show the internal neurons.
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/neural-network-view.png)
 
