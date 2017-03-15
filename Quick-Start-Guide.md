@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 ***[DeepCell Web](http://deep-cell.ucsd.edu/)*** has two main features, which are:
 
@@ -8,19 +8,19 @@
 These two features are independent to each other and you can use any of these during your session with the DeepCell Web.
 
 
-## Basic User Interface
+# Basic User Interface
 
 DeepCell Web is a single page web application and you can access all of its features from the following interface: 
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/overview-annotated.png)
 
-## How to Use
+# How to Use
 
-### 1. Use DeepCell Web as an Ontology Tree Browser
+## 1. Use DeepCell Web as an Ontology Browser
 
 The main view of this application is designed for browsing GO/CLIXO ontology.  This visualized ontology tree is the neural network used for the translator and users can see the actual structure of the ANN visually with this feature.
 
-#### **Browsing**
+### **Browsing**
 
 The main visualization section is interactive. You can use the following actions to zoom/pan the view, just like map applications (e.g., Google Map).
 
@@ -30,14 +30,14 @@ The main visualization section is interactive. You can use the following actions
 
 To show the details about the term, just click it to open the property panel.
 
-##### Select an ontology
+#### Select an ontology (neural network)
 
 In this version, DeepCell Web contains the following ontologies:
 
 * [Gene Ontology](http://www.geneontology.org/)
 * [CLIXO](https://academic.oup.com/bioinformatics/article/30/12/i34/389066/Inferring-gene-ontologies-from-pairwise-similarity) 
 
-By default, Gene Ontology is displayed in the main view.  You can switch the view by selecting one of these from the Neural Network Selector menu on the upper right hand side.  Note that it takes 10-20 seconds to switch the neural network since it downloads and render new data from the server. 
+By default, *Gene Ontology* is displayed in the main view.  You can switch the view by selecting one of these from the Neural Network Selector menu on the upper right hand side.  Note that it takes 10-20 seconds to switch the neural network since it downloads and render new data from the server. 
 
 #### **Locate Terms**
 
