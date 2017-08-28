@@ -1,4 +1,4 @@
-# DeepCell Web v1.0
+# DeepCell Web v1.2
 
 ## Introduction
 
