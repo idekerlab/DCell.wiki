@@ -12,7 +12,7 @@ These two features are independent to each other and you can use any of these du
 
 DeepCell Web is a single page web application and you can access all of its features from the following interface: 
 
-![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/1.2-overview.png)
+![](https://raw.githubusercontent.com/idekerlab/deep-cell/1.2.0/docs/images/1.2-overview.png)
 
 # How to Use
 
