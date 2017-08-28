@@ -77,6 +77,9 @@ Now you can see the terms found by the query.  Click the term name to zoom in.  
 In addition to subsystem browser, this web application can run the translator service from Search Panel. 
 
 ### Run Examples
+
+![](https://raw.githubusercontent.com/idekerlab/deep-cell/1.2.0/docs/images/1.2-example-search.png)
+
 You can build a sample queries by selecting examples from **Simulation Examples** drop-down list.  Just select one of the examples, select those genes, and press **RUN**.
 
 ### How to run the simulation
