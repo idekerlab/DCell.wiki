@@ -41,21 +41,26 @@ The main visualization section is interactive. You can use the following actions
 
 To show the details about the term, just click it to open the property panel.
 
-#### Select an ontology (neural network)
+#### Select Model (neural network)
 
-In this version, DeepCell Web contains the following ontologies:
+In this version, DeepCell Web contains the following models:
 
 * [Gene Ontology](http://www.geneontology.org/)
 * [CLIXO](https://academic.oup.com/bioinformatics/article/30/12/i34/389066/Inferring-gene-ontologies-from-pairwise-similarity) 
 
-By default, *Gene Ontology* is displayed in the main view.  You can switch the view by selecting one of these from the Neural Network Selector menu on the upper right hand side.  Note that it takes 10-20 seconds to switch the neural network since it downloads and render new data from the server. 
+By default, *Gene Ontology* is displayed in the main view.  You can switch the model from the Search Panel:
 
-### **Locate Terms**
+1. Click **BROWSE CELL STRUCTURE** tab
+1. Select a model from **Structural Hierarchy** selector
 
-If you are interested in specific terms or biological functions, you can use the Term Locator to find those terms.  Locating terms is straightforward:
+Note that it takes 10-20 seconds to switch the model since it downloads and render new data from the server and redraw the new subsystem tree. 
 
-1. Click ***LOCATE TERMS*** tab in the search window on the upper left
-1. Type keywords for the terms you are interested in.  (e.g., *proteasome*)
+### Browse Cell Structure
+
+If you are interested in specific terms or biological functions, you can use the Subsystem Search to find those:
+
+1. Click ***BROWSE CELL STRUCTURE*** tab in the search panel on the upper left
+1. Type keywords (e.g. DNA repair), gene names (e.g. REV7) or subsystem ID (e.g. GO:0006282) you are interested in
 1. Click search button (magnifier icon)
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/locate1.png)
