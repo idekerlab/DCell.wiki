@@ -74,7 +74,10 @@ Now you can see the terms found by the query.  Click the term name to zoom in.  
 
 ## 2. Use as Gene Deletion Translator
 
-In addition to ontology browser for visualizing ontology trees used as neural networks in the DeepCell translator service, you can actually run the translator from this web application. 
+In addition to subsystem browser, this web application can run the translator service from Search Panel. 
+
+### Run Examples
+You can build a sample queries by selecting examples from **Simulation Examples** drop-down list.  Just select one of the examples, select those genes, and press **RUN**.
 
 ### How to run the simulation
 
