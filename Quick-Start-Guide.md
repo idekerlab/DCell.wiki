@@ -17,6 +17,15 @@ DeepCell Web is a single page web application and you can access all of its feat
 
 ![](https://raw.githubusercontent.com/idekerlab/deep-cell/1.2.0/docs/images/1.2-overview.png)
 
+The image above is the overview of the DeepCell web application.  There are three sections:
+
+1. Subsystem View - a visualization of cellar system used as the neural network.
+1. Search Panel - Search genes and terms, and build query for simulation
+1. Command buttons - Pan/Zoom and show/hide setting panel
+
+![](https://raw.githubusercontent.com/idekerlab/deep-cell/1.2.0/docs/images/1.2-searchpanel.png)
+(Search Panel)
+
 # How to Use
 
 ## 1. Use DeepCell Web as an Ontology Browser
