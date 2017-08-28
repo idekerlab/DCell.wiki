@@ -1,8 +1,11 @@
 # Overview
 
+## News
+* 8/28/2017 - Updated for Deep-Cell version 1.2.0.
+
 ***[DeepCell Web](http://deep-cell.ucsd.edu/)*** has two main features, which are:
 
-1. **Ontology browser** - for visualizing structure of the neural networks
+1. **Subsystem browser** - for visualizing structure of the subsystem used as the neural networks
 1. **Gene deletion translator** - for calling DeepCell neural network service to simulate gene deletion
 
 These two features are independent to each other and you can use any of these during your session with the DeepCell Web.
