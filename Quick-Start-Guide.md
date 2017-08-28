@@ -63,7 +63,7 @@ If you are interested in specific terms or biological functions, you can use the
 1. Type keywords (e.g. DNA repair), gene names (e.g. REV7) or subsystem ID (e.g. GO:0006282) you are interested in
 1. Click search button (magnifier icon)
 
-![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/locate1.png)
+![](https://raw.githubusercontent.com/idekerlab/deep-cell/1.2.0/docs/images/1.2-subsystem-search.png)
 
 Now you can see the terms found by the query.  Click the term name to zoom in.  If you click the term in the main view, it shows the details for the terms in a separate panel.  Click a gene name to expand the details for the gene.
 
