@@ -57,8 +57,12 @@ Note that it takes 10-20 seconds to switch the model since it downloads and rend
 
 ### Browse Cell Structure
 
-If you are interested in specific terms or biological functions, you can use the Subsystem Search to find those:
+If you are interested in specific terms or biological functions, you can use the Subsystem Search to find those.
 
+#### Run Sample search
+To run some sample search, you can just select one of the examples from the drop-down list under **Subsystem Search**.
+
+#### Search Subsystem
 1. Click ***BROWSE CELL STRUCTURE*** tab in the search panel on the upper left
 1. Type keywords (e.g. DNA repair), gene names (e.g. REV7) or subsystem ID (e.g. GO:0006282) you are interested in
 1. Click search button (magnifier icon)
