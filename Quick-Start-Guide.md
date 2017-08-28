@@ -10,7 +10,6 @@
 
 These two features are independent to each other and you can use any of these during your session with the DeepCell Web.
 
-
 # Basic User Interface
 
 DeepCell Web is a single page web application and you can access all of its features from the following interface: 
@@ -28,11 +27,11 @@ The image above is the overview of the DeepCell web application.  There are thre
 
 # How to Use
 
-## 1. Use DeepCell Web as an Ontology Browser
+## 1. Use DeepCell Web as a subsystem browser
 
-The main view of this application is designed for browsing GO/CLIXO ontology.  This visualized ontology tree is the neural network used for the translator and users can see the actual structure of the ANN visually with this feature.
+The main view of this application is designed for browsing GO/CLIXO representation of the subsystems.  This visualized tree (internally, it's a DAG) is the neural network used for the translator and users can see the actual structure of the ANN visually with this feature.
 
-### **Browsing**
+### Browsing Subsystem
 
 The main visualization section is interactive. You can use the following actions to zoom/pan the view, just like map applications (e.g., Google Map).
 
