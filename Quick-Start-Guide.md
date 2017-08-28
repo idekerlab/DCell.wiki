@@ -84,14 +84,14 @@ You can build a sample queries by selecting examples from **Simulation Examples*
 
 ### How to run the simulation
 
-1. Click ***SEARCH GENES*** tab
+1. Click ***SIMULATE CELL FUNCTION*** tab
 1. Type keywords or exact gene ID for searching genes you want to use for the translation.
 1. Select *TWO genes* from the list.  Note that you need to select exactly two genes.
 1. Click the ***RUN*** button.  This send the pair of genes to the DeepCell server and run the simulation.  Usually, it takes few seconds to finish.
 1. Browse the result.  This is just like the main ontology viewer.  Use your mouse/trackpad to zoom/pan the result view.
 
 #### Limitations
-For this version, you can choose up to two genes for the simulation.  
+For this version, you can choose up to two genes for genetic interactions.  For growth, you can choose any number of genes, but if you choose more than 3 genes, the simulation will take significantly longer than a query with pair of genes.   
 
 ### Result Viewer
 When the simulation finishes, the app displays simulation result as an interactive network view.  It has two modes: basic and neural network views.
@@ -105,9 +105,4 @@ Once you click the term, the internal neurons used in the ANN will be displayed.
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/neuron-expanded.png)
 
-##### Neural Network View
-
-In the DeepCell service, the ontology DAG is used as a neural network.  This view represents the hidden neurons in the terms.  If you choose _Show Neurons_ option, it expands all nodes to show the internal neurons.
-
-![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/neural-network-view.png)
 
