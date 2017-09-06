@@ -88,6 +88,7 @@ You can build a sample queries by selecting examples from **Simulation Examples*
 1. Type keywords or exact gene ID for searching genes you want to use for the translation.
 1. Select *TWO genes* from the list.  Note that you need to select exactly two genes.
 1. Click the ***RUN*** button.  This send the pair of genes to the DeepCell server and run the simulation.  Usually, it takes few seconds to finish.
+1. The app shows terms found on the path to the root in red.  To show more details for the result, click ***EXPLAIN*** button.
 1. Browse the result.  This is just like the main ontology viewer.  Use your mouse/trackpad to zoom/pan the result view.
 
 #### Limitations
@@ -96,7 +97,7 @@ For this version, you can choose up to two genes for genetic interactions.  For 
 ### Result Viewer
 Once simulation is done, the web app displays simulation result as an interactive network view.  It shows routes from the query genes to the root of the subsystem.  Color of the term represents importance of the term in the result.
 
-![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/result-view.png)
+![](https://raw.githubusercontent.com/idekerlab/deep-cell/master/docs/images/1.2-result.png)
 
 Root of the tree is the ***output node*** which represents the score from the simulation.
 
