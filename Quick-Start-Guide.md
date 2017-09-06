@@ -94,15 +94,15 @@ You can build a sample queries by selecting examples from **Simulation Examples*
 For this version, you can choose up to two genes for genetic interactions.  For growth, you can choose any number of genes, but if you choose more than 3 genes, the simulation will take significantly longer than a query with pair of genes.   
 
 ### Result Viewer
-When the simulation finishes, the app displays simulation result as an interactive network view.  It has two modes: basic and neural network views.
-
-#### Basic Network View
-This view shows routes from the pair of genes to the root of the ontology tree.  Size of the term represents importance of the term in the result.
+Once simulation is done, the web app displays simulation result as an interactive network view.  It shows routes from the query genes to the root of the subsystem.  Color of the term represents importance of the term in the result.
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/result-view.png)
 
-Once you click the term, the internal neurons used in the ANN will be displayed.
+Root of the tree is the ***output node*** which represents the score from the simulation.
 
-![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/neuron-expanded.png)
+Range of the output:
+
+* For Growth - (TBD)
+* For Genetic Interaction - 0-1
 
 
