@@ -8,7 +8,7 @@ The ***[DCell](http://d-cell.ucsd.edu/)*** web server simulates the translation 
 
 [Quick Start Guide](Quick-Start-Guide) 
 
-Please see our publication in _Nature Methods_ for more information about model training. [J Ma*, MK Yu*, S Fong*, K Ono, E Sage, B Demchak, R Sharan, T Ideker. Using deep learning to model the hierarchical structure and function of a cell. Nature Methods. doi:10.1038/nmeth.4627](https://www.nature.com/articles/nmeth.4627)
+Please see the DCell publication for more information about model training. [J Ma*, MK Yu*, S Fong*, K Ono, E Sage, B Demchak, R Sharan, T Ideker. Using deep learning to model the hierarchical structure and function of a cell. Nature Methods. doi:10.1038/nmeth.4627](https://www.nature.com/articles/nmeth.4627)
 
 ### License
 DCell is an open source software distributed under [MIT License](https://opensource.org/licenses/MIT)
