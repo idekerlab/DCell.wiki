@@ -4,21 +4,14 @@
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/overview.png)
 
-***[DCell Web](http://deep-cell.ucsd.edu/)*** provides simple user interface for browsing ontology trees used as neural networks for the gene deletion simulator.  Also, you can access the DeepCell translator service from your web browsers.
+***[DCell](http://deep-cell.ucsd.edu/)*** simulates the translation of genotype to phenotype. Given a genotype consisting of a set of deleted genes in _S. cerevisiae_, DCell will predict the cell growth phenotype and explain how this phenotype arises from changes in the state of cellular subsystems. For example, the cell growth phenotype for cyt1Δ cox7Δ can be explained by changes to the state of mitochondrial respiratory chain.
 
 ## User Documents
 
 * [Quick Start Guide](Quick-Start-Guide) - **Please read this first!**
 * Publication - in progress
 
-## Developer Guide
-(TBD)
-
-## Deploy your own DeepCell neural network server
-(TBD)
-
 ----
-
 
 ### License
 DeepCell Web is an open source software distributed under [MIT License](https://opensource.org/licenses/MIT)
