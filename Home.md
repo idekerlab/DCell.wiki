@@ -6,9 +6,11 @@
 
 The ***[DCell](http://d-cell.ucsd.edu/)*** web server simulates the translation of genotype to phenotype. Given a genotype consisting of a set of deleted genes in _S. cerevisiae_, DCell will predict the cell growth phenotype and explain how this phenotype arises from changes to the states of cellular subsystems. For example, the cell growth phenotype for cyt1Δ cox7Δ can be explained by changes to the state of mitochondrial respiratory chain and its subcomponents.
 
-[Quick Start Guide](Quick-Start-Guide) 
-
 Please see the DCell publication for more information about model training. [J Ma*, MK Yu*, S Fong*, K Ono, E Sage, B Demchak, R Sharan, T Ideker. Using deep learning to model the hierarchical structure and function of a cell. Nature Methods. doi:10.1038/nmeth.4627](https://www.nature.com/articles/nmeth.4627)
+
+## Quick Start Guide
+
+[Quick Start Guide](Quick-Start-Guide) 
 
 ### License
 DCell is an open source software distributed under [MIT License](https://opensource.org/licenses/MIT)
