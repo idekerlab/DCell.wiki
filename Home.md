@@ -1,10 +1,10 @@
-# DeepCell Web v1.2
+# DCell v1.4
 
 ## Introduction
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/overview.png)
 
-***[DeepCell Web](http://deep-cell.ucsd.edu/)*** provides simple user interface for browsing ontology trees used as neural networks for the gene deletion simulator.  Also, you can access the DeepCell translator service from your web browsers.
+***[DCell Web](http://deep-cell.ucsd.edu/)*** provides simple user interface for browsing ontology trees used as neural networks for the gene deletion simulator.  Also, you can access the DeepCell translator service from your web browsers.
 
 ## User Documents
 
