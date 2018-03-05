@@ -10,8 +10,7 @@ Please see our publication in _Nature Methods_ for more information about the mo
 
 ## User Documents
 
-* [Quick Start Guide](Quick-Start-Guide) - **Please read this first!**
-* 
+[Quick Start Guide](Quick-Start-Guide) - **Please read this first!**
 ----
 
 ### License
