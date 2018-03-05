@@ -5,6 +5,8 @@
 
 ## Simulating genotype-phenotype translation for cyt1Δ cox7Δ
 
+![](../docs/images/1.4_overview.PNG)
+
 1. In the "Genotype Builder" search box, type in the names of genes that you want to delete and click on the search symbol. You may search for genes by symbol (e.g. CYT1), the systematic name in the Saccharomyces Genome Database (e.g. YOR065W), or by keywords matching the gene's description (e.g. Cytochrome c1). Clicking on the "Example" button (lower-left corner of the page) will run a search for the CYT1 and COX7 genes.
 
 2. In the search results, select the check boxes for the genes you want to delete. For example, selecting the check boxes for "CYT1 (YOR065W)" and "COX7 (YMR256C)" will create the cyt1Δcox7Δ.
