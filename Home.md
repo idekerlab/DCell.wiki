@@ -11,7 +11,7 @@
 [Quick Start Guide](Quick-Start-Guide) 
 
 ### License
-DCell is an open source software distributed under [MIT License](https://opensource.org/licenses/MIT)
+DCell is an open-source software distributed under a [MIT License](https://opensource.org/licenses/MIT)
 
 ### Questions?
 
