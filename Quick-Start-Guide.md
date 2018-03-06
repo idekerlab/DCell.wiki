@@ -1,4 +1,4 @@
-***[DCell](http://d-cell.ucsd.edu/)*** is a neural network model of budding yeast, a basic eukaryotic cell. The model structure corresponds exactly to the hierarchy of ~2500 cellular subsystems. Given this neural network structure, DCell has been trained to translate genotype to phenotype. Given a genotype consisting of a set of deleted genes in _S. cerevisiae_, DCell will predict the cell growth phenotype and explain how this phenotype arises from changes in the state of cellular subsystems. For example in the screenshot, changes to the states of mitochondrial respiratory chain and its sub-components explain the cell growth phenotype for the genotype cyt1Δcox7Δ.
+***[DCell](http://d-cell.ucsd.edu/)*** is a neural network model of budding yeast, a basic eukaryotic cell. The model structure corresponds exactly to the hierarchy of 2,526 cellular subsystems. Given this neural network structure, DCell has been trained to translate genotype to phenotype. Given a genotype consisting of a set of deleted genes in _S. cerevisiae_, DCell will predict the cell growth phenotype and explain how this phenotype arises from changes in the state of cellular subsystems. For example in the screenshot, changes to the states of mitochondrial respiratory chain and its sub-components explain the cell growth phenotype for the genotype cyt1Δcox7Δ.
 
 ![](http://chianti.ucsd.edu/~mikeyu/1.4_overview.png)
 
@@ -15,6 +15,8 @@ The following steps will simulate the cell growth phenotype for the genotype cyt
 1. **Simulate genotype-phenotype translation.** Click on the _Simulate_ button to simulate a genotype-phenotype translation.
 
    Once simulation is done, an interactive network is displayed.  It shows routes from the deleted genes through cellular subsystems (e.g. mitochondrial respiratory chain) to eventually the root node representing cell growth. The color of each node represents the change in state of a cellular subsystem (or growth) from its state in a wildtype genotype.
+
+The DCell application uses a hierarchy of cellular subsystems defined by the Gene Ontology to simulate cell growth phenotype. The DCell paper ([Ma et al. 2018](https://www.nature.com/articles/nmeth.4627)) describes the results of using a hierarchy of cellular subsystems, known as CliXO, that was inferred by integrating 'omics networks, including protein-protein interactions and gene co-expression. The paper also describes the simulation of genetic interaction phenotypes.
 
 ## News
 * 3/5/2018 - Quick Start Guide updated for DCell version 1.4.0.
