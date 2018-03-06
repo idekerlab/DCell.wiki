@@ -1,4 +1,4 @@
-***[DCell](http://d-cell.ucsd.edu/)*** is a neural network model of budding yeast, a basic eukaryotic cell. The model structure corresponds exactly to the hierarchy of 2,526 cellular subsystems. Given this neural network structure, DCell has been trained to translate genotype to phenotype. Given a genotype consisting of a set of deleted genes in _S. cerevisiae_, DCell will predict the cell growth phenotype and explain how this phenotype arises from changes in the state of cellular subsystems. For example in the screenshot, changes to the states of mitochondrial respiratory chain and its sub-components explain the cell growth phenotype for the genotype cyt1Δcox7Δ.
+***[DCell](http://d-cell.ucsd.edu/)*** is a neural network model of budding yeast, a basic eukaryotic cell. The model structure corresponds exactly to a hierarchy of 2,526 cellular subsystems. Given this neural network structure, DCell has been trained to translate genotype to phenotype. Given a genotype consisting of a set of deleted genes in _S. cerevisiae_, DCell will predict the cell growth phenotype and explain how this phenotype arises from changes in the states of cellular subsystems. For example in the screenshot, changes to the states of mitochondrial respiratory chain and its sub-components explain the cell growth phenotype for the genotype cyt1Δcox7Δ.
 
 ![](http://chianti.ucsd.edu/~mikeyu/1.4_overview.png)
 
@@ -22,10 +22,10 @@ The DCell web application currently supports the simulation of cell growth pheno
 * 3/5/2018 - Quick Start Guide updated for DCell version 1.4.0.
 * 8/28/2017 - Quick Start Guide updated for DCell version 1.2.0.
 
-### License
+## License
 DCell is open-source software distributed under an [MIT License](https://opensource.org/licenses/MIT)
 
-### Questions?
+## Questions?
 
 Please send your questions to kono@ucsd.edu.
 
