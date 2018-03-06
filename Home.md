@@ -2,9 +2,9 @@
 
 ## Introduction
 
-![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/overview.png)
+![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/1.4_overview.PNG)
 
-The ***[DCell](http://d-cell.ucsd.edu/)*** web server simulates the translation of genotype to phenotype. Given a genotype consisting of a set of deleted genes in _S. cerevisiae_, DCell will predict the cell growth phenotype and explain how this phenotype arises from changes to the states of cellular subsystems. For example, the cell growth phenotype for cyt1Δ cox7Δ can be explained by changes to the state of mitochondrial respiratory chain and its subcomponents.
+***[DCell](http://d-cell.ucsd.edu/)*** allows you to simulate the translation of genotype to phenotype. Given a genotype consisting of a set of deleted genes in _S. cerevisiae_, DCell will predict the cell growth phenotype and explain how this phenotype arises from changes in the state of cellular subsystems. For example, changes to the states of mitochondrial respiratory chain and its sub-components explain the cell growth phenotype for cyt1Δcox7Δ.
 
 ## Quick Start Guide
 
