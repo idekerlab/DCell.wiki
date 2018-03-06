@@ -1,7 +1,3 @@
-## News
-* 3/5/2018 - Quick Start Guide updated for DCell version 1.4.0.
-* 8/28/2017 - Quick Start Guide updated for DCell version 1.2.0.
-
 ## Example genotype-phenotype translation of cyt1Δcox7Δ 
 
 ![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/1.4_overview.PNG)
@@ -21,3 +17,7 @@ The following steps will simulate the cell growth phenotype for the genotype cyt
 1. **Simulate genotype-phenotype translation.** Click on the _Simulate_ button to simulate a genotype-phenotype translation.
 
    Once simulation is done, an interactive network is displayed.  It shows routes from the deleted genes through cellular subsystems (e.g. mitochondrial respiratory chain) to eventually the root node representing cell growth. The color of each node represents the change in state of a cellular subsystem (or growth) from its state in a wildtype genotype.
+
+## News
+* 3/5/2018 - Quick Start Guide updated for DCell version 1.4.0.
+* 8/28/2017 - Quick Start Guide updated for DCell version 1.2.0.
