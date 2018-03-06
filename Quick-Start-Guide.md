@@ -4,7 +4,7 @@
 
 ## Example genotype-phenotype translation of cyt1Δcox7Δ 
 
-<img src="https://github.com/idekerlab/DCell/blob/master/docs/images/1.4_overview.PNG" width="75%">
+![](https://github.com/idekerlab/deep-cell/blob/master/docs/images/1.4_overview.PNG)
 
 ***
 
